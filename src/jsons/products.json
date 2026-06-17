@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "title": "Toyota GR86 2024",
+    "description": "Coupé deportivo 2.4L boxer, 228 CV, tracción trasera. Motor atmosférico de alta respuesta, ideal para entusiastas del manejo.",
+    "price": 38500000,
+    "stock": 5
+  },
+  {
+    "id": 2,
+    "title": "Honda CB650R 2023",
+    "description": "Naked de media cilindrada, 95 CV, motor en línea de 4 cilindros. Ágil en ciudad y cómoda en ruta.",
+    "price": 12900000,
+    "stock": 2
+  },
+  {
+    "id": 3,
+    "title": "Ford Mustang GT 2024",
+    "description": "Muscle car icónico con motor V8 5.0L de 450 CV. Diseño agresivo, sonido inconfundible y tracción trasera.",
+    "price": 71000000,
+    "stock": 0
+  },
+  {
+    "id": 4,
+    "title": "Yamaha MT-07 2024",
+    "description": "Naked de gran carácter con motor bicilíndrico de 689cc y 75 CV. Liviana, versátil y muy entretenida.",
+    "price": 9800000,
+    "stock": 8
+  },
+  {
+    "id": 5,
+    "title": "Volkswagen Golf GTI 2024",
+    "description": "Hot hatch de referencia con motor 2.0 TSI de 245 CV. Tecnología DSG de doble embrague y diferencial electrónico.",
+    "price": 44200000,
+    "stock": 3
+  },
+  {
+    "id": 6,
+    "title": "Kawasaki Z900 2024",
+    "description": "Supernaked de 948cc y 125 CV. Estética intimidante, chasis ligero y electrónica avanzada de serie.",
+    "price": 14500000,
+    "stock": 6
+  },
+  {
+    "id": 7,
+    "title": "BMW M2 2024",
+    "description": "Coupé de altas prestaciones con motor S58 de 460 CV. Diferencial M activo y suspensión adaptativa de serie.",
+    "price": 98000000,
+    "stock": 1
+  },
+  {
+    "id": 8,
+    "title": "Suzuki GSX-S1000 2023",
+    "description": "Naked de litro derivada de la GSX-R, 152 CV y electrónica completa: control de tracción, modos de manejo y quickshifter.",
+    "price": 17800000,
+    "stock": 4
+  },
+  {
+    "id": 9,
+    "title": "Mazda MX-5 RF 2024",
+    "description": "Roadster japonés con motor 2.0L de 184 CV. Techo retráctil fastback, dirección asistida eléctrica y tracción trasera pura.",
+    "price": 52000000,
+    "stock": 2
+  },
+  {
+    "id": 10,
+    "title": "Ducati Monster 937 2023",
+    "description": "Naked italiana con motor Testastretta de 111 CV. Chasis monocasco de aluminio, frenos Brembo y electrónica Bosch.",
+    "price": 21500000,
+    "stock": 3
+  },
+  {
+    "id": 11,
+    "title": "Hyundai Elantra N 2024",
+    "description": "Sedán deportivo con motor 2.0T de 276 CV y caja de cambios manual de 6 velocidades. El sedán sport más accesible del segmento.",
+    "price": 39800000,
+    "stock": 7
+  },
+  {
+    "id": 12,
+    "title": "KTM 890 Duke R 2023",
+    "description": "Naked austríaca de 889cc y 121 CV. Suspensión WP APEX ajustable, frenos Brembo Stylema y chasis trellis de acero.",
+    "price": 16200000,
+    "stock": 0
+  },
+  {
+    "id": 13,
+    "title": "Subaru BRZ 2024",
+    "description": "Coupé compacto con motor boxer 2.4L de 234 CV. Equilibrio de pesos 53/47 y dirección de precisión quirúrgica.",
+    "price": 36900000,
+    "stock": 4
+  },
+  {
+    "id": 14,
+    "title": "Triumph Street Triple RS 2024",
+    "description": "Naked británica de 765cc y 130 CV. Quickshifter bidireccional, frenos Brembo M50 monobloque y pantalla TFT de 5 pulgadas.",
+    "price": 19400000,
+    "stock": 2
+  },
+  {
+    "id": 15,
+    "title": "Honda Civic Type R 2024",
+    "description": "Hot hatch con motor 2.0 VTEC Turbo de 330 CV. Tracción delantera llevada al límite con diferencial de deslizamiento limitado.",
+    "price": 68000000,
+    "stock": 1
+  },
+  {
+    "id": 16,
+    "title": "Harley-Davidson Iron 883 2023",
+    "description": "Sportster con motor Evolution de 883cc. Estética dark custom, horquilla invertida y llantas de radios negro mate.",
+    "price": 15600000,
+    "stock": 5
+  },
+  {
+    "id": 17,
+    "title": "Renault Mégane RS Trophy 2023",
+    "description": "Hot hatch francés con motor 1.8T de 300 CV y caja EDC. Suspensión Öhlins, diferencial Torsen y frenos Brembo de serie.",
+    "price": 47500000,
+    "stock": 0
+  },
+  {
+    "id": 18,
+    "title": "BMW R1250 GS 2024",
+    "description": "Adventure tourer de referencia mundial con motor Boxer de 136 CV. Control de tracción en off-road, ESA electrónico y pantalla TFT.",
+    "price": 28900000,
+    "stock": 3
+  },
+  {
+    "id": 19,
+    "title": "Audi TT RS 2023",
+    "description": "Coupé de altas prestaciones con motor 5 cilindros TFSI de 400 CV. Quattro con torque vectoring y 0 a 100 km/h en 3.7 segundos.",
+    "price": 112000000,
+    "stock": 1
+  },
+  {
+    "id": 20,
+    "title": "Aprilia RS 660 2024",
+    "description": "Supersport bicilíndrica de 659cc y 100 CV. Aerodinámica de MotoGP en escala, electrónica de seis ejes y quickshifter de serie.",
+    "price": 18300000,
+    "stock": 6
+  },
+  {
+    "id": 21,
+    "title": "Porsche 718 Cayman 2024",
+    "description": "Coupé de motor central con 2.0T de 300 CV. Dirección de precisión deportiva, PDK de doble embrague y PASM de serie.",
+    "price": 148000000,
+    "stock": 2
+  },
+  {
+    "id": 22,
+    "title": "Yamaha R7 2023",
+    "description": "Supersport accesible con motor MT-07 en chasis rígido y carenado aerodinámico. 73 CV, suspensión KYB y frenos radiales.",
+    "price": 11700000,
+    "stock": 9
+  },
+  {
+    "id": 23,
+    "title": "Nissan Z 2024",
+    "description": "Deportivo japonés clásico renovado con motor V6 biturbo de 400 CV. Caja manual de 6 velocidades y diferencial electrónico.",
+    "price": 63000000,
+    "stock": 3
+  },
+  {
+    "id": 24,
+    "title": "Honda Africa Twin 1100 2024",
+    "description": "Adventure dual-sport con motor parallel twin de 102 CV. Transmisión DCT opcional, suspensión Showa EERA y depósito de 24.8L.",
+    "price": 24100000,
+    "stock": 4
+  },
+  {
+    "id": 25,
+    "title": "Alpine A110 S 2023",
+    "description": "Coupé francés de motor central con 1.8T de 300 CV y solo 1114 kg. Pureza de manejo sin asistencias electrónicas intrusivas.",
+    "price": 125000000,
+    "stock": 0
+  },
+  {
+    "id": 26,
+    "title": "Kawasaki Ninja ZX-10R 2024",
+    "description": "Superbike homologada de competición con motor de 998cc y 210 CV. Chasis de aluminio, Öhlins electrónico y aerodinámica con winglets.",
+    "price": 31500000,
+    "stock": 2
+  },
+  {
+    "id": 27,
+    "title": "Volkswagen Polo GTI 2024",
+    "description": "Hot hatch compacto con motor 2.0 TSI de 207 CV. El inicio perfecto en el mundo deportivo accesible con tecnología del Golf GTI.",
+    "price": 29800000,
+    "stock": 11
+  },
+  {
+    "id": 28,
+    "title": "Royal Enfield Interceptor 650 2024",
+    "description": "Classic roadster con motor parallel twin de 648cc y 47 CV. Estética retro británica, sonido característico y confiabilidad moderna.",
+    "price": 7400000,
+    "stock": 14
+  },
+  {
+    "id": 29,
+    "title": "Seat León Cupra 310 2024",
+    "description": "Hot hatch español con motor 2.0 TSI de 310 CV. Diferencial electrónico de tracción delantera y modos de manejo configurables.",
+    "price": 41600000,
+    "stock": 5
+  },
+  {
+    "id": 30,
+    "title": "Ducati Panigale V2 2024",
+    "description": "Supersport italiana con motor Superquadro de 155 CV. Aerodinámica derivada de la V4, Öhlins de serie y frenos Brembo Stylema.",
+    "price": 26800000,
+    "stock": 3
+  }
+]
