@@ -1,0 +1,17 @@
+.cart-icon-container{
+    position: relative;
+}
+
+.counter-cart{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    bottom: -13px;
+    right: -13px;
+    background-color: red;
+    color:white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

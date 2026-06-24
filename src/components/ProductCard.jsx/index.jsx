@@ -1,13 +1,20 @@
 import "./index.css"
 import { Link } from "react-router-dom"
+import { useContext} from "react"
+import { CartContext } from "../../context/cartContext"
+import { FavoritesContext } from "../../context/favoritesContext"
 
-function ProductCard({id, title, description, price, stock, onAddToCart, onFavorite, onViewDetail }) {
+function ProductCard({id, title, description, price, stock, onViewDetail }) {
+
+  const {setCart,onAddToCart} = useContext(CartContext)
+  const {onAddToFavorites} = useContext(FavoritesContext)
+
 
   return (
     <article className="product-card">
       <div className="product-card__image">
         <CarPlaceholder />
-        <button className="product-card__fav" onClick={onFavorite} aria-label="Agregar a favoritos">
+        <button className="product-card__fav" onClick={() => onAddToFavorites(id)} aria-label="Agregar a favoritos">
           <HeartIcon />
         </button>
       </div>
@@ -27,7 +34,7 @@ function ProductCard({id, title, description, price, stock, onAddToCart, onFavor
           <Link to={`/product-details/${id}`} className="product-card__btn product-card__btn--detail">
             <EyeIcon />
           </Link>
-          <button className={`product-card__btn`} onClick={onAddToCart} aria-label="Agregar al carrito">
+          <button className={`product-card__btn`} onClick={() => onAddToCart(id,1)} aria-label="Agregar al carrito">
             <CartIcon />
           </button>
         </div>

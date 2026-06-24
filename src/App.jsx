@@ -4,6 +4,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import ProductDetail from './pages/ProductDetails'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
+import Favorites from './pages/Favorites'
 
 function App() {
 
@@ -12,6 +13,7 @@ function App() {
         <Navbar/>
         <Routes>
            <Route path='/' element={<Home/>}/>
+           <Route path='/favorites' element={<Favorites/>}/>
            <Route path='/product-details/:id' element={<ProductDetail/>}/>
         </Routes>
         <Footer/>

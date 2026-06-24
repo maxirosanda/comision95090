@@ -1,10 +1,12 @@
 import { useParams } from "react-router-dom"
 import products from '../../jsons/products.json'
-import { useEffect, useState } from "react"
+import { useContext, useEffect, useState } from "react"
 import "./index.css"
+import { CartContext } from "../../context/cartContext"
 
 function ProductDetail() {
   const { id } = useParams()
+  const {onAddToCart} = useContext(CartContext)
 
   const [product, setProduct] = useState({
     title: "",
@@ -15,7 +17,7 @@ function ProductDetail() {
 
   useEffect(() => {
     if (products) {
-      const found = products.find((p) => p.id === Number(id))
+      const found = products.find((product) => product.id === Number(id))
       if (found) {
         setProduct({
           title: found.title,
@@ -74,7 +76,7 @@ function ProductDetail() {
           <div className="pd__actions">
             <button
               className="pd__btn-cart"
-              disabled={product.stock === 0}
+              onClick={() => onAddToCart(id,1)}
             >
               <CartIcon />
               Agregar al carrito
