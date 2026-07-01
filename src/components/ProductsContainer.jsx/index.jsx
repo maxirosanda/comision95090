@@ -1,33 +1,37 @@
 import './index.css'
-import products from '../../jsons/products.json'
 import ProductCard from '../ProductCard.jsx'
-import { useContext, useEffect } from 'react'
+import { useContext, useEffect,useState } from 'react'
 import { CartContext } from '../../context/cartContext.jsx'
 import { FavoritesContext } from '../../context/favoritesContext.jsx'
+import { db } from '../../firebase.js'
+import { collection, getDocs } from 'firebase/firestore'
+import Loading from '../Loading/index.jsx'
 
 
 function ProductsContainer(){
 
-    const {cart,counterCart} = useContext(CartContext)
-    const {favorites} = useContext(FavoritesContext)
+    const {onAddToCart} = useContext(CartContext)
+    const {onAddToFavorites} = useContext(FavoritesContext)
+    const [products,setProducts] = useState([])
+
+    const getProducts = async () =>{
+
+        const snapshot = await getDocs(collection(db,"products"))
+        setProducts(snapshot.docs.map(doc => ({id:doc.id,...doc.data()})))
+    }
 
     useEffect(()=>{
-        console.log(counterCart)
-        console.log(cart)
-    },[cart])
+        getProducts()
+    },[])
 
-        useEffect(()=>{
-        console.log("favoritos")
-        console.log(favorites)
-    },[favorites])
-
+    if(products.length === 0) return <Loading/>
 
 
     return (
         <section className='product-container'>
             {products.map(({id, title, description, price, stock}) => {
                 
-                return <ProductCard key={id} id={id} title={title} description={description} price={price} stock={stock} />
+                return <ProductCard key={id} onAddToCart={onAddToCart} onAddToFavorites={onAddToFavorites} id={id} title={title} description={description} price={price} stock={stock} />
             })}
 
         </section>

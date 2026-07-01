@@ -1,8 +1,10 @@
 import { useParams } from "react-router-dom"
-import products from '../../jsons/products.json'
 import { useContext, useEffect, useState } from "react"
 import "./index.css"
 import { CartContext } from "../../context/cartContext"
+import { getDoc,doc } from "firebase/firestore"
+import { db } from "../../firebase"
+import Loading from "../../components/Loading"
 
 function ProductDetail() {
   const { id } = useParams()
@@ -15,19 +17,21 @@ function ProductDetail() {
     stock: 0,
   })
 
-  useEffect(() => {
-    if (products) {
-      const found = products.find((product) => product.id === Number(id))
-      if (found) {
+
+  const getProduct = async () =>{
+
+        const docSnap = await getDoc(doc(db,"products",id))
         setProduct({
-          title: found.title,
-          description: found.description,
-          price: found.price,
-          stock: found.stock,
+          id:docSnap.id,
+          ...docSnap.data()
         })
-      }
-    }
-  }, [id])
+  }
+
+    useEffect(()=>{
+        getProduct()
+    },[])
+
+    if(!product.title) return <Loading/>
 
   return (
     <div className="pd">

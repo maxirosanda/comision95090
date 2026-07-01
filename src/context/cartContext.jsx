@@ -1,4 +1,4 @@
-import { createContext,useState } from "react";
+import { createContext,useState,useCallback } from "react";
 
 export const CartContext = createContext()
 
@@ -8,7 +8,7 @@ export const CartProvider = ({children}) => {
     const [counterCart, setCounterCart] = useState(0)
 
 
-    const onAddToCart = (id,quantity) =>{
+    const onAddToCart = useCallback((id,quantity) =>{
 
         const productExist = cart.some(product => product.id === id)
         setCounterCart(counterCart + quantity)
@@ -31,7 +31,7 @@ export const CartProvider = ({children}) => {
 
         setCart([...cart,{id,quantity}])
 
-    }
+    },[])
 
     /*const plusProductsCart = () =>{
         setCounterCart(counterCart + 1)

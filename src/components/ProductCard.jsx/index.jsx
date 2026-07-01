@@ -1,14 +1,8 @@
 import "./index.css"
 import { Link } from "react-router-dom"
-import { useContext} from "react"
-import { CartContext } from "../../context/cartContext"
-import { FavoritesContext } from "../../context/favoritesContext"
+import { memo } from "react"
 
-function ProductCard({id, title, description, price, stock, onViewDetail }) {
-
-  const {setCart,onAddToCart} = useContext(CartContext)
-  const {onAddToFavorites} = useContext(FavoritesContext)
-
+function ProductCard({id, title, description, price, stock, onViewDetail, onAddToCart,onAddToFavorites }) {
 
   return (
     <article className="product-card">
@@ -91,4 +85,4 @@ function CartIcon() {
   )
 }
 
-export default ProductCard
+export default memo(ProductCard)

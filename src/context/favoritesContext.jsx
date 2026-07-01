@@ -1,11 +1,11 @@
-import { createContext, useState } from "react";
+import { createContext, useCallback, useState } from "react";
 
 export const FavoritesContext = createContext()
 
 export function FavoritesProvider({children}){
     const [favorites,setFavorites] = useState([])
 
-    const onAddToFavorites = (id) => {
+    const onAddToFavorites = useCallback( (id) => {
 
         const productExist = favorites.some(product => product.id === id)
 
@@ -15,7 +15,7 @@ export function FavoritesProvider({children}){
 
         setFavorites([...favorites,{id}])
 
-    }
+    },[favorites])
 
     return (
         <FavoritesContext.Provider value={{favorites,onAddToFavorites}}>
