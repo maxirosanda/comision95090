@@ -5,6 +5,12 @@
   justify-content: center;
   gap: 12px;
   padding: 40px;
+  width: 100dvw;
+  height: 100dvh;
+  position: fixed;
+  background-color: #d32f2f;
+  z-index: 200;
+  top: 0;
 }
 
 .loading__spinner {
@@ -17,7 +23,7 @@
 }
 
 .loading__text {
-  color: #555;
+  color: #e0e0e0;
   font-size: 0.95rem;
   margin: 0;
 }

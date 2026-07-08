@@ -5,6 +5,7 @@ import ProductDetail from './pages/ProductDetails'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Favorites from './pages/Favorites'
+import Cart from './pages/Cart'
 
 function App() {
 
@@ -14,6 +15,7 @@ function App() {
         <Routes>
            <Route path='/' element={<Home/>}/>
            <Route path='/favorites' element={<Favorites/>}/>
+           <Route path='/cart' element={<Cart/>}/>
            <Route path='/product-details/:id' element={<ProductDetail/>}/>
         </Routes>
         <Footer/>

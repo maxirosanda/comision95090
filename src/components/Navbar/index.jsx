@@ -39,7 +39,7 @@ function Navbar({ favoritesCount = 0, cartCount = 0 }) {
         </button>
 
         <div className="navbar__divider"/>
-        <button className="navbar__btn">
+        <button className="navbar__btn" onClick={()=>navigate("/cart")}>
           <CartIcon />
         </button>
 
